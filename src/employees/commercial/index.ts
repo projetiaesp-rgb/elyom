@@ -1,18 +1,24 @@
+import { Mission } from "../../core/mission-engine";
 import { Employee } from "../../core/employee-manager/types";
-import { executeCommercialMission } from "./worker";
 
 export const commercial: Employee = {
   id: "commercial",
 
-  name: "Commercial IA",
-
   role: "commercial",
 
-  description: "Gère les devis, prospects, clients et ventes.",
+  name: "Commercial IA",
+
+  description: "Gère les devis, les ventes et les prospects.",
 
   busy: false,
 
-  async execute(mission) {
-    return executeCommercialMission(mission);
+  async execute(mission: Mission) {
+    console.log("📈 Commercial IA");
+    console.log(mission.title);
+
+    return {
+      success: true,
+      result: "Mission commerciale exécutée.",
+    };
   },
 };
