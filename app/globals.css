@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+   --elyom-gold: #D4AF37;
+  --background: #050505;
+  --surface: #0d0d0d;
+  --card: #151515;
+  --primary: #d4a017;
+  --primary-light: #f6c344;
+  --text: #ffffff;
+  --muted: #9ca3af;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: radial-gradient(circle at top right, rgba(212,160,23,.12), transparent 35%),
+              radial-gradient(circle at bottom left, rgba(212,160,23,.08), transparent 40%),
+              var(--background);
+
+  color: var(--text);
+
+  font-family: "Plus Jakarta Sans Variable", sans-serif;
+
+  overflow-x: hidden;
+}
+
+::selection{
+  background:#d4a017;
+  color:#000;
+}
+
+button{
+  transition:.35s;
+}
+
+a{
+  transition:.3s;
+  text-decoration:none;
+  color:inherit;
+}
